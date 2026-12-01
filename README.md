@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I'm Fareedah Abbas
 
-<!--
-**fareedahabbas/fareedahabbas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a web designer and automation developer. I design fast, search-ready websites, build AI automations for follow-ups and admin, and develop SaaS MVPs for service businesses. I work remotely with clients worldwide.
 
-Here are some ideas to get you started:
+**Website:** [fareedahabbas.com](https://fareedahabbas.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I do
+
+- [Website Design & SEO/AEO](https://fareedahabbas.com/services/website-design/)
+- [AI Automation](https://fareedahabbas.com/services/ai-automation/)
+- [SaaS MVPs & Custom Web Apps](https://fareedahabbas.com/services/saas-development/)
+
+### Recent articles
+
+- [Why construction company websites lose quote requests](https://fareedahabbas.com/insights/construction-websites-quote-requests/)
+- [What should an accounting firm's website include in 2026?](https://fareedahabbas.com/insights/accounting-firm-website/)
+- [How small businesses use AI automation to follow up with leads](https://fareedahabbas.com/insights/ai-automation-follow-ups/)
+- [How to make your business show up in AI search results](https://fareedahabbas.com/insights/show-up-in-ai-search/)
+
+### Get in touch
+
+Email [hello@fareedahabbas.com](mailto:hello@fareedahabbas.com) or [book a discovery call](https://fareedahabbas.com/start-a-project/).
